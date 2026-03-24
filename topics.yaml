@@ -1,0 +1,972 @@
+meta:
+  title: AI/ML Engineer Roadmap
+  last_updated: '2026-03-24'
+topics:
+- id: p01_linux
+  title: Linux + Terminal Mastery
+  phase: 1
+  color: '#5F5E5A'
+  subtopics:
+  - id: s01_filesystem
+    title: Filesystem & navigation
+    tasks:
+    - id: t01_001
+      text: Navigate filesystem — ls -la, find, tree, fd
+      tags:
+      - concept
+      done: false
+    - id: t01_002
+      text: File permissions — chmod, chown, sudo explained
+      tags:
+      - concept
+      done: false
+    - id: t01_003
+      text: Pipe mastery — grep, awk, sed, sort, uniq, wc
+      tags:
+      - hands-on
+      done: false
+    - id: t01_004
+      text: Process management — ps aux, kill, htop, background jobs with &
+      tags:
+      - concept
+      done: false
+    - id: t01_005
+      text: Write a project scaffold bash script (auto-creates src/, tests/, logs/)
+      tags:
+      - hands-on
+      done: false
+    - id: t01_006
+      text: Write a backup script with timestamps
+      tags:
+      - hands-on
+      done: false
+  - id: s01_tmux
+    title: tmux
+    tasks:
+    - id: t01_007
+      text: Install tmux, read man page for 15 min
+      tags:
+      - setup
+      done: false
+    - id: t01_008
+      text: Sessions, windows, panes — create all three from scratch
+      tags:
+      - hands-on
+      done: false
+    - id: t01_009
+      text: Create ~/.tmux.conf — prefix Ctrl-a, mouse, history 10000
+      tags:
+      - config
+      done: false
+    - id: t01_010
+      text: tmux as daily driver — spend a full day only using it
+      tags:
+      - hands-on
+      done: false
+  - id: s01_git
+    title: Git & version control
+    tasks:
+    - id: t01_011
+      text: git init, add, commit, push, pull — muscle memory
+      tags:
+      - concept
+      done: false
+    - id: t01_012
+      text: Branching and merging workflow
+      tags:
+      - hands-on
+      done: false
+    - id: t01_013
+      text: .gitignore for Python projects (*.pyc, __pycache__, .env, venv/)
+      tags:
+      - config
+      done: false
+    - id: t01_014
+      text: Dotfiles repo on GitHub — .bashrc, .tmux.conf, setup.sh
+      tags:
+      - project
+      done: false
+- id: p02_python
+  title: Python Foundations
+  phase: 1
+  color: '#534AB7'
+  subtopics:
+  - id: s02_env
+    title: Environment setup
+    tasks:
+    - id: t02_001
+      text: python3-venv — create, activate, deactivate workflow
+      tags:
+      - setup
+      done: false
+    - id: t02_002
+      text: pip, pip freeze, requirements.txt
+      tags:
+      - concept
+      done: false
+    - id: t02_003
+      text: .env files + python-dotenv for storing API keys safely
+      tags:
+      - setup
+      done: false
+    - id: t02_004
+      text: pydantic-settings for app config
+      tags:
+      - concept
+      done: false
+    - id: t02_005
+      text: IPython + JupyterLab running in a tmux pane
+      tags:
+      - setup
+      done: false
+  - id: s02_patterns
+    title: Python patterns for AI work
+    tasks:
+    - id: t02_006
+      text: List/dict comprehensions, generators, yield
+      tags:
+      - concept
+      done: false
+    - id: t02_007
+      text: Decorators — write two from scratch (timer, retry)
+      tags:
+      - hands-on
+      done: false
+    - id: t02_008
+      text: Context managers (with), pathlib for file I/O
+      tags:
+      - concept
+      done: false
+    - id: t02_009
+      text: dataclasses and TypedDict for clean data structures
+      tags:
+      - concept
+      done: false
+    - id: t02_010
+      text: Error handling — try/except/finally, custom exceptions
+      tags:
+      - concept
+      done: false
+    - id: t02_011
+      text: Python logging module — file + terminal output
+      tags:
+      - hands-on
+      done: false
+    - id: t02_012
+      text: Retry decorator with exponential backoff
+      tags:
+      - hands-on
+      done: false
+  - id: s02_async
+    title: Async & concurrency
+    tasks:
+    - id: t02_013
+      text: Why async matters for LLM API calls — latency & concurrency
+      tags:
+      - concept
+      done: false
+    - id: t02_014
+      text: async/await syntax — convert sync code to async
+      tags:
+      - hands-on
+      done: false
+    - id: t02_015
+      text: asyncio.gather, asyncio.run, async context managers
+      tags:
+      - concept
+      done: false
+    - id: t02_016
+      text: Fetch 3 URLs concurrently with httpx — working example
+      tags:
+      - hands-on
+      done: false
+- id: p03_api
+  title: FastAPI + REST + WebSockets
+  phase: 1
+  color: '#993C1D'
+  subtopics:
+  - id: s03_fastapi
+    title: FastAPI fundamentals
+    tasks:
+    - id: t03_001
+      text: Hello world FastAPI app, run with uvicorn, hit with curl
+      tags:
+      - hands-on
+      done: false
+    - id: t03_002
+      text: Path params, query params, request body with Pydantic
+      tags:
+      - concept
+      done: false
+    - id: t03_003
+      text: Response models, status codes, HTTPException
+      tags:
+      - concept
+      done: false
+    - id: t03_004
+      text: Async endpoints — understand when it matters vs sync
+      tags:
+      - concept
+      done: false
+    - id: t03_005
+      text: StreamingResponse — stream text word by word (LLM pattern)
+      tags:
+      - hands-on
+      done: false
+    - id: t03_006
+      text: Routers — split app across multiple files
+      tags:
+      - config
+      done: false
+    - id: t03_007
+      text: CORS + request logging middleware
+      tags:
+      - hands-on
+      done: false
+  - id: s03_websockets
+    title: WebSockets
+    tasks:
+    - id: t03_008
+      text: WebSocket vs HTTP — when to use each
+      tags:
+      - concept
+      done: false
+    - id: t03_009
+      text: FastAPI WebSocket endpoint — echo server
+      tags:
+      - hands-on
+      done: false
+    - id: t03_010
+      text: Connection manager for multiple clients
+      tags:
+      - hands-on
+      done: false
+  - id: s03_docker
+    title: Docker
+    tasks:
+    - id: t03_011
+      text: Images vs containers, layers, build cache
+      tags:
+      - concept
+      done: false
+    - id: t03_012
+      text: Write a Dockerfile for your FastAPI app
+      tags:
+      - hands-on
+      done: false
+    - id: t03_013
+      text: Multi-stage Dockerfile — smaller production images
+      tags:
+      - hands-on
+      done: false
+    - id: t03_014
+      text: Docker Compose — app + Redis running together
+      tags:
+      - hands-on
+      done: false
+- id: p04_llm
+  title: Core LLM Concepts
+  phase: 2
+  color: '#534AB7'
+  subtopics:
+  - id: s04_howllm
+    title: How LLMs work
+    tasks:
+    - id: t04_001
+      text: Tokenization — how text becomes numbers, BPE algorithm
+      tags:
+      - concept
+      done: false
+    - id: t04_002
+      text: Token counting with tiktoken — why it matters for cost
+      tags:
+      - hands-on
+      done: false
+    - id: t04_003
+      text: Attention mechanism — build intuition (not just the name)
+      tags:
+      - concept
+      done: false
+    - id: t04_004
+      text: Context window — what happens at the limit
+      tags:
+      - concept
+      done: false
+    - id: t04_005
+      text: Context management strategies — sliding window, summarisation
+      tags:
+      - concept
+      done: false
+    - id: t04_006
+      text: Hallucinations — why they happen and 5 mitigation strategies
+      tags:
+      - concept
+      done: false
+    - id: t04_007
+      text: Temperature, Top-K, Top-P — hands-on experiments with API
+      tags:
+      - hands-on
+      done: false
+  - id: s04_apis
+    title: LLM APIs
+    tasks:
+    - id: t04_008
+      text: OpenAI API — chat completions, streaming, function calling
+      tags:
+      - hands-on
+      done: false
+    - id: t04_009
+      text: Anthropic API — messages endpoint, streaming, tool use
+      tags:
+      - hands-on
+      done: false
+    - id: t04_010
+      text: Streaming responses — parse SSE chunks correctly
+      tags:
+      - hands-on
+      done: false
+    - id: t04_011
+      text: Token usage tracking — prompt + completion + total cost
+      tags:
+      - hands-on
+      done: false
+    - id: t04_012
+      text: Rate limit handling — retry logic with backoff
+      tags:
+      - hands-on
+      done: false
+    - id: t04_013
+      text: Build multi-provider wrapper — OpenAI + Anthropic same interface
+      tags:
+      - project
+      done: false
+  - id: s04_prompts
+    title: Prompt engineering
+    tasks:
+    - id: t04_014
+      text: System prompt design patterns — role, task, format, constraints
+      tags:
+      - concept
+      done: false
+    - id: t04_015
+      text: Few-shot prompting — when and how
+      tags:
+      - concept
+      done: false
+    - id: t04_016
+      text: Chain of thought (CoT) prompting
+      tags:
+      - concept
+      done: false
+    - id: t04_017
+      text: Structured output prompting — JSON mode
+      tags:
+      - hands-on
+      done: false
+    - id: t04_018
+      text: Prompt version management — JSON file with history
+      tags:
+      - project
+      done: false
+    - id: t04_019
+      text: AI Guardrails — input/output validation patterns
+      tags:
+      - concept
+      done: false
+  - id: s04_memory
+    title: Memory & caching
+    tasks:
+    - id: t04_020
+      text: Conversation history management — sliding window
+      tags:
+      - concept
+      done: false
+    - id: t04_021
+      text: Summary memory — compress long histories
+      tags:
+      - concept
+      done: false
+    - id: t04_022
+      text: Batch processing — when and why to use it
+      tags:
+      - concept
+      done: false
+    - id: t04_023
+      text: Prompt caching — Anthropic and OpenAI cache mechanics
+      tags:
+      - concept
+      done: false
+    - id: t04_024
+      text: LangChain memory module — BufferMemory, SummaryMemory
+      tags:
+      - hands-on
+      done: false
+- id: p05_rag
+  title: RAG Systems
+  phase: 3
+  color: '#0F6E56'
+  subtopics:
+  - id: s05_embeddings
+    title: Embeddings
+    tasks:
+    - id: t05_001
+      text: What an embedding is — high-dimensional space intuition
+      tags:
+      - concept
+      done: false
+    - id: t05_002
+      text: Embedding models — text-embedding-3-small, ada-002, open-source
+      tags:
+      - concept
+      done: false
+    - id: t05_003
+      text: Cosine similarity in pure NumPy — build it before using a library
+      tags:
+      - hands-on
+      done: false
+    - id: t05_004
+      text: Cosine vs dot product vs Euclidean — when to use each
+      tags:
+      - concept
+      done: false
+    - id: t05_005
+      text: Dimensionality — 384 vs 768 vs 1536 dims, what changes
+      tags:
+      - concept
+      done: false
+  - id: s05_chunking
+    title: Chunking strategies
+    tasks:
+    - id: t05_006
+      text: Fixed-size chunking — tokens vs characters
+      tags:
+      - concept
+      done: false
+    - id: t05_007
+      text: Recursive character text splitter
+      tags:
+      - hands-on
+      done: false
+    - id: t05_008
+      text: Chunk overlap — why it matters for retrieval
+      tags:
+      - concept
+      done: false
+    - id: t05_009
+      text: Semantic chunking — split on meaning not character count
+      tags:
+      - concept
+      done: false
+    - id: t05_010
+      text: Metadata preservation during chunking
+      tags:
+      - concept
+      done: false
+  - id: s05_retrieval
+    title: Retrieval patterns
+    tasks:
+    - id: t05_011
+      text: Dense retrieval — embedding similarity search
+      tags:
+      - concept
+      done: false
+    - id: t05_012
+      text: Sparse retrieval — BM25, keyword-based
+      tags:
+      - concept
+      done: false
+    - id: t05_013
+      text: Hybrid retrieval — dense + sparse combined
+      tags:
+      - hands-on
+      done: false
+    - id: t05_014
+      text: Re-ranking with cross-encoders
+      tags:
+      - hands-on
+      done: false
+    - id: t05_015
+      text: MMR — maximal marginal relevance for diverse results
+      tags:
+      - concept
+      done: false
+  - id: s05_vectordbs
+    title: Vector databases
+    tasks:
+    - id: t05_016
+      text: FAISS — local, CPU, no infra — start here
+      tags:
+      - hands-on
+      done: false
+    - id: t05_017
+      text: Chroma — local persistent, easiest full setup
+      tags:
+      - hands-on
+      done: false
+    - id: t05_018
+      text: Qdrant — Docker, production-ready, metadata filters
+      tags:
+      - hands-on
+      done: false
+    - id: t05_019
+      text: Pinecone — cloud managed, metadata filtering
+      tags:
+      - hands-on
+      done: false
+    - id: t05_020
+      text: Weaviate — schema-based, hybrid search built in
+      tags:
+      - hands-on
+      done: false
+    - id: t05_021
+      text: pgvector — if already on Postgres
+      tags:
+      - hands-on
+      done: false
+  - id: s05_pipeline
+    title: RAG pipeline
+    tasks:
+    - id: t05_022
+      text: Naive RAG — chunk → embed → store → retrieve → generate
+      tags:
+      - project
+      done: false
+    - id: t05_023
+      text: Advanced RAG — query rewriting, HyDE, step-back prompting
+      tags:
+      - concept
+      done: false
+    - id: t05_024
+      text: RAG with citations — attribute every answer to a source
+      tags:
+      - project
+      done: false
+    - id: t05_025
+      text: Evaluate retrieval quality — recall@k, MRR
+      tags:
+      - hands-on
+      done: false
+    - id: t05_026
+      text: LangChain — document loaders, splitters, retrieval chains
+      tags:
+      - hands-on
+      done: false
+    - id: t05_027
+      text: LlamaIndex — index types, query engines, node postprocessors
+      tags:
+      - hands-on
+      done: false
+- id: p06_agents
+  title: Agentic AI & Multi-Agent
+  phase: 4
+  color: '#0F6E56'
+  subtopics:
+  - id: s06_fundamentals
+    title: Agent fundamentals
+    tasks:
+    - id: t06_001
+      text: ReAct pattern — Reason + Act loop explained
+      tags:
+      - concept
+      done: false
+    - id: t06_002
+      text: Agent decision loop — observe → think → act → observe
+      tags:
+      - concept
+      done: false
+    - id: t06_003
+      text: Tool calling — function/tool schemas, how the model picks tools
+      tags:
+      - concept
+      done: false
+    - id: t06_004
+      text: Tool calling architectures — parallel, sequential, conditional
+      tags:
+      - concept
+      done: false
+    - id: t06_005
+      text: Stopping conditions — max iterations, goal detection, human-in-loop
+      tags:
+      - concept
+      done: false
+    - id: t06_006
+      text: Error recovery — what happens when a tool fails
+      tags:
+      - concept
+      done: false
+  - id: s06_langgraph
+    title: LangGraph
+    tasks:
+    - id: t06_007
+      text: State machine concept — nodes + edges
+      tags:
+      - concept
+      done: false
+    - id: t06_008
+      text: StateGraph setup — define state schema
+      tags:
+      - hands-on
+      done: false
+    - id: t06_009
+      text: Conditional edges — routing based on agent output
+      tags:
+      - hands-on
+      done: false
+    - id: t06_010
+      text: Checkpointing — persist agent state between runs
+      tags:
+      - hands-on
+      done: false
+    - id: t06_011
+      text: Human-in-the-loop — interrupt and resume
+      tags:
+      - hands-on
+      done: false
+  - id: s06_frameworks
+    title: Multi-agent frameworks
+    tasks:
+    - id: t06_012
+      text: CrewAI — agents, tasks, crews, roles setup
+      tags:
+      - hands-on
+      done: false
+    - id: t06_013
+      text: CrewAI — sequential vs hierarchical process
+      tags:
+      - concept
+      done: false
+    - id: t06_014
+      text: AutoGen — AssistantAgent + UserProxyAgent pattern
+      tags:
+      - hands-on
+      done: false
+    - id: t06_015
+      text: AutoGen — GroupChat for multiple agents
+      tags:
+      - hands-on
+      done: false
+    - id: t06_016
+      text: Supervisor pattern — one agent routes to specialists
+      tags:
+      - concept
+      done: false
+  - id: s06_mcp
+    title: MCP & A2A
+    tasks:
+    - id: t06_017
+      text: MCP — Model Context Protocol concept and spec
+      tags:
+      - concept
+      done: false
+    - id: t06_018
+      text: MCP server vs MCP client — write a simple server
+      tags:
+      - hands-on
+      done: false
+    - id: t06_019
+      text: Connect MCP server to an agent
+      tags:
+      - hands-on
+      done: false
+    - id: t06_020
+      text: A2A protocols — agent-to-agent communication patterns
+      tags:
+      - concept
+      done: false
+- id: p07_cloud
+  title: Cloud & Infrastructure
+  phase: 5
+  color: '#993C1D'
+  subtopics:
+  - id: s07_aws
+    title: AWS core
+    tasks:
+    - id: t07_001
+      text: AWS CLI — configure, profiles, regions
+      tags:
+      - setup
+      done: false
+    - id: t07_002
+      text: IAM — users, roles, policies, least privilege
+      tags:
+      - concept
+      done: false
+    - id: t07_003
+      text: S3 — buckets, objects, presigned URLs, lifecycle rules
+      tags:
+      - hands-on
+      done: false
+    - id: t07_004
+      text: Lambda — function setup, triggers, env vars, layers
+      tags:
+      - hands-on
+      done: false
+    - id: t07_005
+      text: Lambda + API Gateway — serverless REST endpoint
+      tags:
+      - hands-on
+      done: false
+    - id: t07_006
+      text: ECS + ECR — push Docker image, deploy as service
+      tags:
+      - hands-on
+      done: false
+    - id: t07_007
+      text: Bedrock — managed LLMs on AWS, model access setup
+      tags:
+      - hands-on
+      done: false
+    - id: t07_008
+      text: Athena — query S3 data with SQL
+      tags:
+      - concept
+      done: false
+  - id: s07_k8s
+    title: Kubernetes
+    tasks:
+    - id: t07_009
+      text: Pods, deployments, services — the three you need first
+      tags:
+      - concept
+      done: false
+    - id: t07_010
+      text: kubectl — apply, get, describe, logs, exec
+      tags:
+      - hands-on
+      done: false
+    - id: t07_011
+      text: Deploy a FastAPI app to minikube locally
+      tags:
+      - project
+      done: false
+    - id: t07_012
+      text: ConfigMaps + Secrets — manage config and keys
+      tags:
+      - config
+      done: false
+    - id: t07_013
+      text: Horizontal Pod Autoscaling — scale on CPU/custom metrics
+      tags:
+      - hands-on
+      done: false
+  - id: s07_cicd
+    title: CI/CD
+    tasks:
+    - id: t07_014
+      text: GitHub Actions — build Docker image + push to ECR on merge
+      tags:
+      - hands-on
+      done: false
+    - id: t07_015
+      text: GitHub Actions — deploy to ECS on push to main
+      tags:
+      - hands-on
+      done: false
+    - id: t07_016
+      text: Environment secrets in GitHub Actions
+      tags:
+      - config
+      done: false
+    - id: t07_017
+      text: Blue/green deployment concept and rollback strategy
+      tags:
+      - concept
+      done: false
+- id: p08_graphrag
+  title: GraphRAG & Knowledge Graphs
+  phase: 6
+  color: '#185FA5'
+  subtopics:
+  - id: s08_graphs
+    title: Graph databases
+    tasks:
+    - id: t08_001
+      text: Graph concepts — nodes, edges, properties, traversal
+      tags:
+      - concept
+      done: false
+    - id: t08_002
+      text: Neo4j — Cypher query language basics
+      tags:
+      - concept
+      done: false
+    - id: t08_003
+      text: Neo4j — create, read, update, delete nodes and relationships
+      tags:
+      - hands-on
+      done: false
+    - id: t08_004
+      text: Knowledge graph design — entity extraction from text
+      tags:
+      - concept
+      done: false
+  - id: s08_graphrag
+    title: GraphRAG
+    tasks:
+    - id: t08_005
+      text: GraphRAG concept — why graph + RAG together
+      tags:
+      - concept
+      done: false
+    - id: t08_006
+      text: Entity extraction pipeline — NER → graph nodes
+      tags:
+      - hands-on
+      done: false
+    - id: t08_007
+      text: Relationship extraction — edges from text
+      tags:
+      - hands-on
+      done: false
+    - id: t08_008
+      text: Global search (community summaries) vs local search (subgraph)
+      tags:
+      - concept
+      done: false
+    - id: t08_009
+      text: Query routing — when to use graph vs vector retrieval
+      tags:
+      - concept
+      done: false
+    - id: t08_010
+      text: Build GraphRAG system — extract entities, build Neo4j graph, query
+      tags:
+      - project
+      done: false
+- id: p09_finetune
+  title: Fine-Tuning
+  phase: 6
+  color: '#534AB7'
+  subtopics:
+  - id: s09_concepts
+    title: Fine-tuning concepts
+    tasks:
+    - id: t09_001
+      text: Fine-tuning vs RAG — when to use which
+      tags:
+      - concept
+      done: false
+    - id: t09_002
+      text: Full fine-tuning vs LoRA vs QLoRA — tradeoffs
+      tags:
+      - concept
+      done: false
+    - id: t09_003
+      text: RLHF — human feedback loop concept
+      tags:
+      - concept
+      done: false
+    - id: t09_004
+      text: PEFT — parameter-efficient fine-tuning concept
+      tags:
+      - concept
+      done: false
+  - id: s09_practical
+    title: Practical fine-tuning
+    tasks:
+    - id: t09_005
+      text: PyTorch — tensors, autograd, training loop
+      tags:
+      - concept
+      done: false
+    - id: t09_006
+      text: HuggingFace Transformers — from_pretrained, tokenizer, model
+      tags:
+      - hands-on
+      done: false
+    - id: t09_007
+      text: HuggingFace datasets — load, preprocess, tokenize
+      tags:
+      - hands-on
+      done: false
+    - id: t09_008
+      text: LoRA with PEFT library — LoraConfig, get_peft_model
+      tags:
+      - hands-on
+      done: false
+    - id: t09_009
+      text: QLoRA — 4-bit quantisation + LoRA with bitsandbytes
+      tags:
+      - hands-on
+      done: false
+    - id: t09_010
+      text: Fine-tune a 7B model on a custom dataset
+      tags:
+      - project
+      done: false
+    - id: t09_011
+      text: Evaluate fine-tuned model vs base model
+      tags:
+      - project
+      done: false
+- id: p10_eval
+  title: Model Evaluation
+  phase: 6
+  color: '#854F0B'
+  subtopics:
+  - id: s10_benchmarks
+    title: Benchmarks
+    tasks:
+    - id: t10_001
+      text: BLEU — what it measures, limitations
+      tags:
+      - concept
+      done: false
+    - id: t10_002
+      text: ROUGE — ROUGE-1, ROUGE-2, ROUGE-L explained
+      tags:
+      - concept
+      done: false
+    - id: t10_003
+      text: MMLU — multi-task language understanding benchmark
+      tags:
+      - concept
+      done: false
+    - id: t10_004
+      text: GSM8K — grade school math, measures reasoning
+      tags:
+      - concept
+      done: false
+    - id: t10_005
+      text: HumanEval / MBPP — code generation benchmarks
+      tags:
+      - concept
+      done: false
+    - id: t10_006
+      text: SWE-Bench — real software engineering tasks
+      tags:
+      - concept
+      done: false
+    - id: t10_007
+      text: ARC-AGI — abstract reasoning benchmark
+      tags:
+      - concept
+      done: false
+  - id: s10_observability
+    title: Observability & tooling
+    tasks:
+    - id: t10_008
+      text: Weights & Biases — experiment tracking, log metrics and artifacts
+      tags:
+      - hands-on
+      done: false
+    - id: t10_009
+      text: Langsmith — LangChain trace logging and evaluation runs
+      tags:
+      - hands-on
+      done: false
+    - id: t10_010
+      text: Build a custom eval harness for your RAG pipeline
+      tags:
+      - project
+      done: false
+    - id: t10_011
+      text: Model versioning strategy and rollback plan
+      tags:
+      - concept
+      done: false
+    - id: t10_012
+      text: DSPy — programmatic prompt optimisation concept
+      tags:
+      - concept
+      done: false
